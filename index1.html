@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Exam Countdown & Study Planner</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1> Exam Countdown & Study Planner</h1>
+
+    <form id="studyForm">
+      <input type="text" id="examName" placeholder="Exam Name" required />
+      <input type="date" id="examDate" required />
+      <textarea id="topics" placeholder="Study Topics (comma-separated)" required></textarea>
+      <textarea id="subtopics" placeholder="Sub-topics (comma-separated, same count as topics)" required></textarea>
+
+      <div class="time-group">
+        <label>Time per Topic:</label>
+        <input type="number" id="topicHours" placeholder="Hours" required />
+        <input type="number" id="topicMinutes" placeholder="Minutes" />
+      </div>
+
+      <div class="time-group">
+        <label>Time per Sub-topic:</label>
+        <input type="number" id="subtopicHours" placeholder="Hours" required />
+        <input type="number" id="subtopicMinutes" placeholder="Minutes" />
+      </div>
+
+      <button type="submit"> Add Exam</button>
+    </form>
+
+    <button id="showPlansBtn"> Show Previous Plans</button>
+
+    <div id="plansContainer"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

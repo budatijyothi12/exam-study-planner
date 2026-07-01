@@ -1,0 +1,126 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input,
+textarea,
+button {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+.time-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+#plansContainer {
+  margin-top: 30px;
+}
+
+.plan {
+  background-color: #e8f5e9;
+  border-left: 5px solid #4CAF50;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+}
+
+.plan h3 {
+  margin-top: 0;
+  color: #2e7d32;
+}
+
+.flowchart {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.node {
+  background-color: #d0f0c0;
+  border: 1px solid #4CAF50;
+  padding: 10px;
+  border-radius: 5px;
+  position: relative;
+}
+
+.node::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -10px;
+  height: 20px;
+  width: 2px;
+  background: #4CAF50;
+}
+
+.node:last-child::after {
+  display: none;
+}
+
+.sub-node {
+  margin-left: 20px;
+  background: #f0fff0;
+  border-left: 3px solid #81c784;
+  padding-left: 10px;
+  margin-top: 5px;
+}
+
+.plan button {
+  background-color: #e53935;
+  margin-top: 10px;
+}
+
+.plan button:hover {
+  background-color: #c62828;
+}
+
+@media (max-width: 600px) {
+  .time-group {
+    flex-direction: column;
+  }
+}
